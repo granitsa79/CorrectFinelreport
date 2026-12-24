@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "paths": [
+      "./.claude/skills"
+    ]
+  },
+  "permission": {
+    "read": "allow",
+    "grep": "allow",
+    "glob": "allow",
+    "list": "allow",
+    "websearch": "ask",
+    "webfetch": "ask",
+    "edit": "ask",
+    "bash": "ask",
+    "task": "ask",
+    "skill": "ask"
+  }
+}
